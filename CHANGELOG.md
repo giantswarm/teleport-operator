@@ -13,6 +13,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Default `teleport.teleportVersion` to empty instead of `16.1.7`, so no `teleportVersionOverride` is set unless configured and `teleport-kube-agent` runs its bundled Teleport version.
+- Update `tbot` to v18.11.13 and require `teleport.tbotVersion` instead of falling back to `teleport.teleportVersion`.
 - Create join tokens with `CreateToken` instead of upserting them, and delete them by the names stored in the cluster's Secret and ConfigMap instead of listing all tokens. The operator's Teleport role now needs only `create`, `read` and `delete` on `token`; `list` and `update` are no longer used. A Secret or ConfigMap without a readable token does not block cluster deletion.
 
 ### Fixed

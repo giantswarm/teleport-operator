@@ -28,7 +28,7 @@ spec:
         {{- end }}
       containers:
       - name: tbot
-        image: gsoci.azurecr.io/giantswarm/tbot-distroless:{{ .Values.teleport.tbotVersion | default .Values.teleport.teleportVersion }}
+        image: gsoci.azurecr.io/giantswarm/tbot-distroless:{{ required "teleport.tbotVersion is required" .Values.teleport.tbotVersion }}
         command:
           - tbot
         args:
