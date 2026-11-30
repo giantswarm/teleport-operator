@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.16.0] - 2026-11-30
+
 ### Added
 
 - Label every kube-agent with `giantswarm.io/installation: <management cluster>` in the rendered `teleport-kube-agent` values (nested and flat layouts), so Teleport roles can be scoped to one management cluster's clusters.
@@ -231,7 +233,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.1.0] - 2023-08-09
 
-[Unreleased]: https://github.com/giantswarm/teleport-operator/compare/v0.15.0...HEAD
+[Unreleased]: https://github.com/giantswarm/teleport-operator/compare/v0.16.0...HEAD
+[0.16.0]: https://github.com/giantswarm/teleport-operator/compare/v0.15.0...v0.16.0
 [0.15.0]: https://github.com/giantswarm/teleport-operator/compare/v0.14.0...v0.15.0
 [0.14.0]: https://github.com/giantswarm/teleport-operator/compare/v0.13.0...v0.14.0
 [0.13.0]: https://github.com/giantswarm/teleport-operator/compare/v0.12.4...v0.13.0
