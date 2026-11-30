@@ -18,8 +18,7 @@ teleport:
   managementClusterName: ""
   proxyAddr: test.teleport.giantswarm.io:443
   teleportClusterName: test.teleport.giantswarm.io
-  teleportVersion: 16.1.7
-  # Set this to empty after teleport version can be >= v18
+  teleportVersion: ""
   tbotVersion: 18.7.4
 
 pod:
