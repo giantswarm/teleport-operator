@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Push the image to Aliyun from the in-China runner (`split-china-push` and `sync-china-registry`), so a hanging Aliyun push no longer blocks the chart publish. v0.16.0 never got its chart published because the push hung.
+
 ## [0.16.0] - 2026-11-30
 
 ### Added
