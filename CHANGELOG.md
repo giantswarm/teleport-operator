@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.16.1] - 2026-11-30
+
 ### Changed
 
 - Push the image to Aliyun from the in-China runner (`split-china-push` and `sync-china-registry`), so a hanging Aliyun push no longer blocks the chart publish. v0.16.0 never got its chart published because the push hung.
@@ -237,7 +239,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.1.0] - 2023-08-09
 
-[Unreleased]: https://github.com/giantswarm/teleport-operator/compare/v0.16.0...HEAD
+[Unreleased]: https://github.com/giantswarm/teleport-operator/compare/v0.16.1...HEAD
+[0.16.1]: https://github.com/giantswarm/teleport-operator/compare/v0.16.0...v0.16.1
 [0.16.0]: https://github.com/giantswarm/teleport-operator/compare/v0.15.0...v0.16.0
 [0.15.0]: https://github.com/giantswarm/teleport-operator/compare/v0.14.0...v0.15.0
 [0.14.0]: https://github.com/giantswarm/teleport-operator/compare/v0.13.0...v0.14.0
