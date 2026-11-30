@@ -19,7 +19,7 @@ teleport:
   proxyAddr: test.teleport.giantswarm.io:443
   teleportClusterName: test.teleport.giantswarm.io
   teleportVersion: ""
-  tbotVersion: 18.7.4
+  tbotVersion: 18.11.13
 
 pod:
   user:
