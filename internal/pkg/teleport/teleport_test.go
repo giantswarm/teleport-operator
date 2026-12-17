@@ -1,7 +1,6 @@
 package teleport
 
 import (
-	"context"
 	"fmt"
 	"testing"
 
@@ -90,6 +89,20 @@ func Test_AreTeleportAppsEnabled(t *testing.T) {
 			values:      "apps: [oh no\n",
 			expectError: true,
 		},
+		{
+			name:     "flat dynamic apps only",
+			values:   "appResources:\n  - labels: {cluster: test}\n",
+			expected: true,
+		},
+		{
+			name:     "nested dynamic apps only",
+			values:   "apps: []\nteleport-kube-agent:\n  appResources:\n    - labels: {cluster: test}\n",
+			expected: true,
+		},
+		{
+			name:   "empty dynamic app lists",
+			values: "appResources: []\nteleport-kube-agent:\n  appResources: []\n",
+		},
 	}
 
 	for _, tc := range testCases {
@@ -111,7 +124,7 @@ func Test_AreTeleportAppsEnabled(t *testing.T) {
 			teleport := New(test.NamespaceName, &config.Config{AppName: test.AppName}, token.NewGenerator())
 			teleport.Client = ctrlClient
 
-			actual, err := teleport.AreTeleportAppsEnabled(context.TODO(), test.ClusterName, test.NamespaceName)
+			actual, err := teleport.AreTeleportAppsEnabled(t.Context(), test.ClusterName, test.NamespaceName)
 			test.CheckError(t, tc.expectError, err)
 			if err != nil {
 				return

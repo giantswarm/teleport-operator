@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Include the app role in join tokens when the agent uses dynamic application selectors.
+
 ## [0.16.1] - 2026-11-30
 
 ### Changed
