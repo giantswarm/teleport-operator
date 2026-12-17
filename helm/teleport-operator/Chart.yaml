@@ -1,6 +1,6 @@
 name: teleport-operator
-version: 0.16.1
-appVersion: 0.16.1
+version: 0.16.2
+appVersion: 0.16.2
 description: "Teleport operator"
 home: "https://github.com/giantswarm/teleport-operator"
 apiVersion: v1
