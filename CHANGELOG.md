@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Update the tbot image to `v18.11.18`.
+
 ## [0.16.2] - 2026-12-17
 
 ### Fixed
