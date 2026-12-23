@@ -10,8 +10,8 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/gravitational/teleport/api v0.0.0-20260825163510-1283425b60ec
 	github.com/gravitational/trace v1.5.4
-	github.com/onsi/ginkgo/v2 v2.40.0
-	github.com/onsi/gomega v1.47.2
+	github.com/onsi/ginkgo/v2 v2.40.1
+	github.com/onsi/gomega v1.47.3
 	github.com/pkg/errors v0.9.1
 	google.golang.org/grpc v1.86.0
 	gopkg.in/yaml.v3 v3.0.1
